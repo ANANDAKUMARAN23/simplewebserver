@@ -36,6 +36,7 @@ Start the server script and check for errors.
 Open a browser and navigate to http://127.0.0.1:8000 (or the assigned port).
 
 ## PROGRAM:
+```
 <!DOCTYPE html>
 <html>
     <head>
@@ -48,6 +49,7 @@ Open a browser and navigate to http://127.0.0.1:8000 (or the assigned port).
         <h2>Thanks for visit</h2>
     </body>
 </html>
+```
 
 ## OUTPUT:
 <img width="1421" height="828" alt="exp 1" src="https://github.com/user-attachments/assets/cc6a4a6e-ab0e-4b5a-af2e-64706e5f0c00" />
